@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BMI Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>JavaScript BMI Calculator</h1>
+
+    <!-- Height Input -->
+    <div class="form-group">
+      <label for="height">Height:</label>
+      <select id="heightUnit">
+        <option value="cm">Centimeter</option>
+        <option value="m">Meter</option>
+        <option value="ft">Feet</option>
+      </select>
+      <select id="height">
+        <option value="">Select height</option>
+        <script>
+          for(let i=120; i<=220; i+=5) {
+            document.write(`<option value="${i}">${i}</option>`);
+          }
+        </script>
+      </select>
+    </div>
+
+    <!-- Weight Input -->
+    <div class="form-group">
+      <label for="weight">Weight:</label>
+      <select id="weightUnit">
+        <option value="kg">Kg</option>
+        <option value="lb">Pounds</option>
+      </select>
+      <select id="weight">
+        <option value="">Select weight</option>
+        <option value="">Select weight</option>
+        <!-- Weight options from 25 to 100 -->
+        <script>
+          for(let i=25; i<=100; i++) {
+            document.write(`<option value="${i}">${i}</option>`);
+          }
+        </script>
+      </select>
+    </div>
+
+    <!-- Buttons -->
+    <div class="buttons">
+      <button id="resetBtn" class="reset">Reset</button>
+      <button id="calculateBtn" class="calculate">Calculate</button>
+    </div>
+
+    <!-- Result -->
+    <div id="result">
+      <p>Your BMI: <span id="bmiValue">--</span></p>
+      <p>Status: <span id="bmiStatus">--</span></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

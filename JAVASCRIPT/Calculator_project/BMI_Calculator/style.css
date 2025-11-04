@@ -1,0 +1,85 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+
+  /* ✅ Add background image */
+  background: url("https://c8.alamy.com/comp/2GGJXN1/bmi-and-weight-loss-banner-background-2GGJXN1.jpg")
+              no-repeat center center fixed;
+  background-size: cover; /* Make it cover full screen */
+}
+
+.container {
+  background: rgba(169, 214, 184, 0.85); /* ✅ Semi-transparent so background is visible */
+  padding: 25px 35px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  width: 320px;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+.form-group {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 10px 0;
+}
+
+label {
+  font-weight: bold;
+  margin-right: 10px;
+  width: 60px;
+}
+
+select, input {
+  padding: 6px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+select {
+  margin-right: 5px;
+}
+
+.buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+}
+
+button {
+  padding: 8px 15px;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.reset {
+  background-color: #f1c40f;
+}
+
+.calculate {
+  background-color: #007bff;
+  color: white;
+}
+
+.calculate:hover {
+  background-color: #0056b3;
+}
+
+#result {
+  margin-top: 15px;
+  font-size: 16px;
+  font-weight: bold;
+  background: rgba(255, 255, 255, 0.8);
+  padding: 8px;
+  border-radius: 6px;
+}

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Simon Says — JavaScript Game</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="game" role="application" aria-label="Simon Says game">
+<h2>Simon Says</h2>
+<div class="board" id="board">
+<div class="pad green" data-color="green" id="green">A</div>
+<div class="pad red" data-color="red" id="red">B</div>
+<div class="pad yellow" data-color="yellow" id="yellow">C</div>
+<div class="pad blue" data-color="blue" id="blue">D</div>
+</div>
+
+
+<div class="controls">
+<div class="left">
+<button id="start" class="btn-primary">Start</button>
+<button id="strict">Strict: Off</button>
+</div>
+<div class="right">
+<div class="status">Step: <span class="score" id="score">0</span></div>
+</div>
+</div>
+
+
+<p class="footer">Click the colored pads or press keys A, B, C, D to play.</p>
+</main>
+
+
+<script src="script.js"></script>
+</body>
+</html>
