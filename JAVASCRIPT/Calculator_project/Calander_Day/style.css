@@ -1,0 +1,59 @@
+body {
+  background: url("https://wallpapers.com/images/hd/google-calendar-background-tfpb8g86k386xz0l.jpg")
+              no-repeat center center fixed;
+  background-size: cover;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+body, html {
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.7);
+  width: 320px;
+}
+
+select, button {
+  width: 90%;
+  margin: 8px 0;
+  padding: 8px;
+  border-radius: 5px;
+  border: none;
+  font-size: 16px;
+}
+
+select {
+  background: rgba(255, 255, 255, 0.85);
+}
+
+button {
+  background-color: #4CAF50;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #45a049;
+}
+
+.result-box {
+  border: 2px solid #4CAF50;
+  padding: 10px;
+  margin-top: 15px;
+  background-color: rgba(255, 255, 255, 0.9);
+  color: #333;
+  font-size: 18px;
+  text-align: center;
+  border-radius: 5px;
+  min-height: 30px;
+}

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Find Day of Week</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2> Hey Ramjee, Find the Day</h2>
+
+    <!-- Dropdowns -->
+    <select id="day">
+      <option value="">Day</option>
+      <!-- Days 1–31 -->
+      <script>
+        for (let d = 1; d <= 31; d++) {
+          document.write(`<option value="${d}">${d}</option>`);
+        }
+      </script>
+    </select>
+
+    <select id="month">
+      <option value="">Month</option>
+      <option value="0">January</option>
+      <option value="1">February</option>
+      <option value="2">March</option>
+      <option value="3">April</option>
+      <option value="4">May</option>
+      <option value="5">June</option>
+      <option value="6">July</option>
+      <option value="7">August</option>
+      <option value="8">September</option>
+      <option value="9">October</option>
+      <option value="10">November</option>
+      <option value="11">December</option>
+    </select>
+
+    <select id="year">
+      <option value="">Year</option>
+      <script>
+        for (let y = 1900; y <= 2099; y++) {
+          document.write(`<option value="${y}">${y}</option>`);
+        }
+      </script>
+    </select>
+
+    <button onclick="findDay()">Find Day</button>
+
+    <!-- ✅ Result Box INSIDE container -->
+    <div class="result-box" id="result"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

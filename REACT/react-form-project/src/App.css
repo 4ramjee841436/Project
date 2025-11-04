@@ -1,0 +1,32 @@
+.App {
+  text-align: center;
+  margin-top: 40px;
+}
+
+form {
+  display: inline-block;
+  text-align: left;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  background-color: #72be9a;
+}
+
+input {
+  margin-left: 10px;
+  padding: 5px;
+}
+
+button {
+  margin-top: 15px;
+  padding: 8px 16px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
